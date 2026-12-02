@@ -52,3 +52,4 @@ DocuMind
 │   │   ├── gemini/
 │   │   │   ├── GeminiEmbeddingService.kt
 │   │   │   └── GeminiQaService.kt
+<!-- PRism test: pull request diff analysis -->
